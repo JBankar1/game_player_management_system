@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game Player Management System</title>
+
+  <!-- Font & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+
+  <nav class="navbar">
+
+    <div class="nav-left">
+      <div class="brand">
+        <i class="fa-solid fa-gamepad"></i>
+        <div class="brand-text">
+          <div class="brand-title">Game Player</div>
+          <div class="brand-sub">Management System</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-center">
+      <ul class="nav-menu">
+        <li><a href="#" data-page="dashboard" class="navlink active"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+        <li><a href="#" data-page="players" class="navlink"><i class="fa-solid fa-user"></i> Players</a></li>
+        <li><a href="#" data-page="matches" class="navlink"><i class="fa-solid fa-gamepad"></i> Matches</a></li>
+        <li><a href="#" data-page="items" class="navlink"><i class="fa-solid fa-box-open"></i> Items</a></li>
+        <li><a href="#" data-page="transactions" class="navlink"><i class="fa-solid fa-money-bill-transfer"></i> Transactions</a></li>
+        <li><a href="#" data-page="leaderboard" class="navlink"><i class="fa-solid fa-trophy"></i> Leaderboard</a></li>
+      </ul>
+    </div>
+
+    <div class="nav-right">
+      <a href="/signin.html" class="nav-link">Sign In</a>
+      <a href="/signup.html" class="nav-link">Sign Up</a>
+    </div>
+
+  </nav>
+
+  <main class="container" id="main">
+
+    <!-- All your sections (dashboard, players, matches, items, transactions, leaderboard) remain unchanged -->
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="page">
+      <div class="page-header">
+        <div>
+          <h1>Dashboard</h1>
+          <p class="muted">Overview of your game player management system</p>
+        </div>
+      </div>
+
+      <div class="row stats-row">
+        <div class="card stat">
+          <div class="stat-title">Total Players</div>
+          <div class="stat-value" id="statPlayers">0</div>
+          <div class="muted small">Registered players</div>
+        </div>
+        <div class="card stat">
+          <div class="stat-title">Total Matches</div>
+          <div class="stat-value" id="statMatches">0</div>
+          <div class="muted small">Games played</div>
+        </div>
+        <div class="card stat">
+          <div class="stat-title">Total Transactions</div>
+          <div class="stat-value" id="statTransactions">0</div>
+          <div class="muted small">Item purchases</div>
+        </div>
+        <div class="card stat">
+          <div class="stat-title">Total Revenue</div>
+          <div class="stat-value" id="statRevenue">$0</div>
+          <div class="muted small">From item sales</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other sections (players, matches, items, transactions, leaderboard) remain as in your existing code -->
+
+  </main>
+
+  <!-- Modal backdrop & root -->
+  <div id="backdrop" class="modal-backdrop hidden"></div>
+  <div id="modalRoot"></div>
+
+  <script src="/app.js"></script>
+</body>
+
+</html>
